@@ -104,7 +104,7 @@ def get_model(iterations):
         "deep_nlms": True,
         "memory_hidden_dims": 32,
         "do_layernorm_nlm": False,
-        "backbone_type": "resnet18-2",   # ensure pretrained inside if possible
+        "backbone_type": "resnet18-4",   # ensure pretrained inside if possible
         "positional_embedding_type": "none",
         "out_dims": 10,
         "dropout": 0.1,
