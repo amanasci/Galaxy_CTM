@@ -1,0 +1,37 @@
+Loading Galaxy10 once...
+/home/aman.kumar/.astroNN/datasets/Galaxy10_DECals.h5 was found!
+
+===== FLOPs REPORT =====
+Using neuron select type: random-pairing
+Synch representation size action: 32
+Synch representation size out: 32
+
+Iterations: 2
+Inference (test) GFLOPs: 0.3877
+Training GFLOPs:        1.1630
+Using neuron select type: random-pairing
+Synch representation size action: 32
+Synch representation size out: 32
+
+Iterations: 5
+Inference (test) GFLOPs: 0.4203
+Training GFLOPs:        1.2608
+
+========================
+
+Using neuron select type: random-pairing
+Synch representation size action: 32
+Synch representation size out: 32
+Epoch 01 | Train Loss 2.322 Acc 8.06% | Test Loss 2.304 Acc 7.72%
+Epoch 02 | Train Loss 2.223 Acc 17.04% | Test Loss 2.049 Acc 26.16%
+Epoch 03 | Train Loss 1.877 Acc 28.22% | Test Loss 1.876 Acc 27.00%
+Epoch 04 | Train Loss 1.655 Acc 36.18% | Test Loss 1.639 Acc 36.75%
+Epoch 05 | Train Loss 1.497 Acc 42.37% | Test Loss 1.408 Acc 45.83%
+Epoch 06 | Train Loss 1.344 Acc 47.51% | Test Loss 1.307 Acc 48.65%
+Epoch 07 | Train Loss 1.218 Acc 52.67% | Test Loss 1.214 Acc 50.45%
+Epoch 08 | Train Loss 1.076 Acc 58.62% | Test Loss 1.151 Acc 56.65%
+Epoch 09 | Train Loss 0.956 Acc 63.51% | Test Loss 1.029 Acc 60.37%
+Epoch 10 | Train Loss 0.868 Acc 67.39% | Test Loss 0.957 Acc 62.34%
+Epoch 11 | Train Loss 0.807 Acc 69.86% | Test Loss 0.950 Acc 63.19%
+Epoch 12 | Train Loss 0.766 Acc 71.35% | Test Loss 0.847 Acc 68.88%
+Epoch 13 | Train Loss 0.723 Acc 72.70% | Test Loss 0.818 Acc 68.55%
