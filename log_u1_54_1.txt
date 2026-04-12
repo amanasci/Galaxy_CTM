@@ -1,0 +1,21 @@
+/home/aman.kumar/miniconda3/envs/aman/lib/python3.11/site-packages/astroNN/__init__.py:5: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import get_distribution
+2026-04-12 11:31:19.210441: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-04-12 11:31:19.259785: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-04-12 11:31:20.418331: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Loading Galaxy10 once...
+/home/aman.kumar/.astroNN/datasets/Galaxy10_DECals.h5 was found!
+Traceback (most recent call last):
+  File "/home/aman.kumar/aman/CTM/code/ctm_u1.py", line 121, in <module>
+    model = get_model(iterations=2).to(device)   # start cheap
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/aman.kumar/aman/CTM/code/ctm_u1.py", line 113, in get_model
+    return ContinuousThoughtMachine(**config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/aman.kumar/aman/CTM/continuous-thought-machines/models/ctm.py", line 120, in __init__
+    self.verify_args()
+  File "/home/aman.kumar/aman/CTM/continuous-thought-machines/models/ctm.py", line 499, in verify_args
+    assert self.backbone_type in VALID_BACKBONE_TYPES + ['none'], \
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Invalid backbone_type: resnet54-1

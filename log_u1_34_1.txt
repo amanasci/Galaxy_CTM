@@ -1,0 +1,119 @@
+/home/aman.kumar/miniconda3/envs/aman/lib/python3.11/site-packages/astroNN/__init__.py:5: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import get_distribution
+2026-04-12 11:39:04.205668: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-04-12 11:39:04.256927: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-04-12 11:39:05.427835: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+/home/aman.kumar/aman/CTM/code/ctm_u1.py:128: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+Loading Galaxy10 once...
+/home/aman.kumar/.astroNN/datasets/Galaxy10_DECals.h5 was found!
+Using neuron select type: random-pairing
+Synch representation size action: 32
+Synch representation size out: 32
+/home/aman.kumar/aman/CTM/code/ctm_u1.py:144: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+/home/aman.kumar/aman/CTM/code/ctm_u1.py:188: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+Epoch 01 | Train Loss 2.302 Acc 4.42% | Test Loss 2.283 Acc 15.95%
+Epoch 02 | Train Loss 2.220 Acc 18.31% | Test Loss 2.111 Acc 23.51%
+Epoch 03 | Train Loss 1.960 Acc 24.50% | Test Loss 1.825 Acc 28.47%
+Epoch 04 | Train Loss 1.776 Acc 30.97% | Test Loss 1.726 Acc 32.86%
+Epoch 05 | Train Loss 1.635 Acc 36.71% | Test Loss 1.591 Acc 36.53%
+Epoch 06 | Train Loss 1.492 Acc 41.81% | Test Loss 1.591 Acc 37.20%
+Epoch 07 | Train Loss 1.336 Acc 47.09% | Test Loss 1.372 Acc 44.93%
+Epoch 08 | Train Loss 1.241 Acc 50.48% | Test Loss 1.567 Acc 39.12%
+Epoch 09 | Train Loss 1.142 Acc 54.63% | Test Loss 1.100 Acc 57.44%
+Epoch 10 | Train Loss 1.057 Acc 58.46% | Test Loss 1.128 Acc 54.90%
+Epoch 11 | Train Loss 1.000 Acc 61.20% | Test Loss 1.072 Acc 57.33%
+Epoch 12 | Train Loss 0.955 Acc 63.57% | Test Loss 1.101 Acc 60.37%
+Epoch 13 | Train Loss 0.887 Acc 66.49% | Test Loss 1.039 Acc 59.86%
+Epoch 14 | Train Loss 0.843 Acc 68.34% | Test Loss 0.865 Acc 67.31%
+Epoch 15 | Train Loss 0.806 Acc 69.80% | Test Loss 0.823 Acc 68.66%
+Epoch 16 | Train Loss 0.769 Acc 70.71% | Test Loss 0.845 Acc 67.14%
+Epoch 17 | Train Loss 0.748 Acc 71.97% | Test Loss 0.752 Acc 71.20%
+Epoch 18 | Train Loss 0.730 Acc 72.47% | Test Loss 0.765 Acc 71.25%
+Epoch 19 | Train Loss 0.716 Acc 72.74% | Test Loss 0.744 Acc 71.76%
+Epoch 20 | Train Loss 0.703 Acc 73.56% | Test Loss 0.737 Acc 71.53%
+Switching CTM iterations to 5
+Using neuron select type: random-pairing
+Synch representation size action: 32
+Synch representation size out: 32
+Epoch 21 | Train Loss 0.709 Acc 71.83% | Test Loss 0.707 Acc 70.91%
+Epoch 22 | Train Loss 0.640 Acc 73.74% | Test Loss 0.637 Acc 73.56%
+Epoch 23 | Train Loss 0.622 Acc 74.53% | Test Loss 0.659 Acc 72.38%
+Epoch 24 | Train Loss 0.624 Acc 74.36% | Test Loss 0.666 Acc 71.48%
+Epoch 25 | Train Loss 0.610 Acc 74.49% | Test Loss 0.717 Acc 70.07%
+Epoch 26 | Train Loss 0.590 Acc 75.20% | Test Loss 0.657 Acc 72.83%
+Epoch 27 | Train Loss 0.577 Acc 75.84% | Test Loss 0.690 Acc 70.52%
+Epoch 28 | Train Loss 0.586 Acc 75.18% | Test Loss 0.592 Acc 74.18%
+Epoch 29 | Train Loss 0.573 Acc 75.45% | Test Loss 0.714 Acc 69.84%
+Epoch 30 | Train Loss 0.575 Acc 75.45% | Test Loss 0.574 Acc 74.80%
+Epoch 31 | Train Loss 0.555 Acc 76.22% | Test Loss 0.652 Acc 72.21%
+Epoch 32 | Train Loss 0.552 Acc 76.36% | Test Loss 0.579 Acc 75.14%
+Epoch 33 | Train Loss 0.540 Acc 76.69% | Test Loss 0.614 Acc 74.13%
+Epoch 34 | Train Loss 0.544 Acc 76.39% | Test Loss 0.598 Acc 73.84%
+Epoch 35 | Train Loss 0.525 Acc 77.09% | Test Loss 0.559 Acc 75.42%
+Epoch 36 | Train Loss 0.524 Acc 77.50% | Test Loss 0.622 Acc 72.10%
+Epoch 37 | Train Loss 0.518 Acc 77.21% | Test Loss 0.547 Acc 75.48%
+Epoch 38 | Train Loss 0.496 Acc 78.15% | Test Loss 0.540 Acc 76.16%
+Epoch 39 | Train Loss 0.502 Acc 77.82% | Test Loss 0.557 Acc 74.75%
+Epoch 40 | Train Loss 0.500 Acc 77.82% | Test Loss 0.527 Acc 76.44%
+Epoch 41 | Train Loss 0.494 Acc 77.84% | Test Loss 0.519 Acc 76.94%
+Epoch 42 | Train Loss 0.492 Acc 78.02% | Test Loss 0.571 Acc 74.63%
+Epoch 43 | Train Loss 0.483 Acc 78.62% | Test Loss 0.562 Acc 74.52%
+Epoch 44 | Train Loss 0.481 Acc 78.53% | Test Loss 0.554 Acc 76.16%
+Epoch 45 | Train Loss 0.477 Acc 78.77% | Test Loss 0.502 Acc 77.62%
+Epoch 46 | Train Loss 0.472 Acc 78.84% | Test Loss 0.524 Acc 76.44%
+Epoch 47 | Train Loss 0.468 Acc 78.93% | Test Loss 0.519 Acc 76.55%
+Epoch 48 | Train Loss 0.471 Acc 78.81% | Test Loss 0.591 Acc 74.46%
+Epoch 49 | Train Loss 0.461 Acc 79.22% | Test Loss 0.572 Acc 75.25%
+Epoch 50 | Train Loss 0.471 Acc 78.89% | Test Loss 0.536 Acc 76.04%
+Epoch 51 | Train Loss 0.459 Acc 78.99% | Test Loss 0.508 Acc 78.18%
+Epoch 52 | Train Loss 0.460 Acc 79.22% | Test Loss 0.480 Acc 78.18%
+Epoch 53 | Train Loss 0.454 Acc 79.38% | Test Loss 0.508 Acc 76.78%
+Epoch 54 | Train Loss 0.442 Acc 79.69% | Test Loss 0.491 Acc 78.75%
+Epoch 55 | Train Loss 0.437 Acc 79.97% | Test Loss 0.538 Acc 75.76%
+Epoch 56 | Train Loss 0.439 Acc 80.12% | Test Loss 0.478 Acc 78.18%
+Epoch 57 | Train Loss 0.431 Acc 80.32% | Test Loss 0.555 Acc 73.90%
+Epoch 58 | Train Loss 0.428 Acc 80.43% | Test Loss 0.508 Acc 77.51%
+Epoch 59 | Train Loss 0.433 Acc 80.22% | Test Loss 0.476 Acc 78.58%
+Epoch 60 | Train Loss 0.434 Acc 80.14% | Test Loss 0.458 Acc 78.97%
+Epoch 61 | Train Loss 0.423 Acc 80.65% | Test Loss 0.477 Acc 77.68%
+Epoch 62 | Train Loss 0.425 Acc 80.66% | Test Loss 0.473 Acc 78.35%
+Epoch 63 | Train Loss 0.414 Acc 81.18% | Test Loss 0.445 Acc 80.27%
+Epoch 64 | Train Loss 0.419 Acc 80.97% | Test Loss 0.469 Acc 78.52%
+Epoch 65 | Train Loss 0.406 Acc 81.39% | Test Loss 0.505 Acc 77.51%
+Epoch 66 | Train Loss 0.409 Acc 81.16% | Test Loss 0.465 Acc 79.03%
+Epoch 67 | Train Loss 0.404 Acc 81.46% | Test Loss 0.449 Acc 79.71%
+Epoch 68 | Train Loss 0.400 Acc 81.44% | Test Loss 0.457 Acc 79.26%
+Epoch 69 | Train Loss 0.402 Acc 81.47% | Test Loss 0.461 Acc 78.97%
+Epoch 70 | Train Loss 0.396 Acc 81.66% | Test Loss 0.452 Acc 79.43%
+Epoch 71 | Train Loss 0.396 Acc 81.86% | Test Loss 0.457 Acc 78.92%
+Epoch 72 | Train Loss 0.389 Acc 81.93% | Test Loss 0.458 Acc 79.31%
+Epoch 73 | Train Loss 0.386 Acc 81.94% | Test Loss 0.435 Acc 80.67%
+Epoch 74 | Train Loss 0.384 Acc 82.01% | Test Loss 0.456 Acc 79.03%
+Epoch 75 | Train Loss 0.387 Acc 82.07% | Test Loss 0.440 Acc 80.21%
+Epoch 76 | Train Loss 0.382 Acc 82.25% | Test Loss 0.435 Acc 80.33%
+Epoch 77 | Train Loss 0.376 Acc 82.35% | Test Loss 0.459 Acc 79.09%
+Epoch 78 | Train Loss 0.381 Acc 82.29% | Test Loss 0.441 Acc 80.05%
+Epoch 79 | Train Loss 0.373 Acc 82.67% | Test Loss 0.421 Acc 80.89%
+Epoch 80 | Train Loss 0.375 Acc 82.48% | Test Loss 0.429 Acc 81.06%
+Epoch 81 | Train Loss 0.368 Acc 82.78% | Test Loss 0.427 Acc 81.06%
+Epoch 82 | Train Loss 0.370 Acc 82.64% | Test Loss 0.413 Acc 81.45%
+Epoch 83 | Train Loss 0.372 Acc 82.58% | Test Loss 0.430 Acc 80.44%
+Epoch 84 | Train Loss 0.363 Acc 82.79% | Test Loss 0.425 Acc 80.78%
+Epoch 85 | Train Loss 0.360 Acc 83.09% | Test Loss 0.411 Acc 81.91%
+Epoch 86 | Train Loss 0.362 Acc 83.10% | Test Loss 0.429 Acc 80.78%
+Epoch 87 | Train Loss 0.356 Acc 83.23% | Test Loss 0.422 Acc 81.06%
+Epoch 88 | Train Loss 0.357 Acc 83.19% | Test Loss 0.424 Acc 80.72%
+Epoch 89 | Train Loss 0.364 Acc 82.68% | Test Loss 0.420 Acc 81.23%
+Epoch 90 | Train Loss 0.355 Acc 83.34% | Test Loss 0.415 Acc 81.45%
+Epoch 91 | Train Loss 0.355 Acc 83.27% | Test Loss 0.420 Acc 80.61%
+Epoch 92 | Train Loss 0.355 Acc 83.16% | Test Loss 0.413 Acc 81.29%
+Epoch 93 | Train Loss 0.356 Acc 83.20% | Test Loss 0.412 Acc 81.62%
+Epoch 94 | Train Loss 0.353 Acc 83.59% | Test Loss 0.415 Acc 81.29%
+Epoch 95 | Train Loss 0.353 Acc 83.35% | Test Loss 0.412 Acc 81.57%
+Epoch 96 | Train Loss 0.354 Acc 83.29% | Test Loss 0.415 Acc 81.29%
+Epoch 97 | Train Loss 0.346 Acc 83.57% | Test Loss 0.414 Acc 81.34%
+Epoch 98 | Train Loss 0.355 Acc 83.15% | Test Loss 0.413 Acc 81.45%
+Epoch 99 | Train Loss 0.350 Acc 83.46% | Test Loss 0.415 Acc 81.29%
+Epoch 100 | Train Loss 0.352 Acc 83.17% | Test Loss 0.415 Acc 81.29%
+Done. Model saved.
